@@ -1057,7 +1057,7 @@ class Component extends DCLogic {
       closeModal: () => { clearInterval(this._slideIv); this.setState({ modalIdx: null }); },
       stop: (e) => e.stopPropagation(),
       toast: this.state.toast,
-      downloadCV: () => window.open('Doc_download/cv.pdf', '_blank'),
+      downloadCV: () => window.open('Doc_download/Cv_Gadou_Leila.pdf', '_blank'),
       submitForm: (e) => { e.preventDefault(); e.target.reset(); this.notify('Merci ! Votre message a bien été envoyé (démo).'); }
     };
   }
